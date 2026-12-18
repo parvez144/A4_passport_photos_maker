@@ -1,0 +1,19 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Generated output
+passport_photo_cropped.jpg
+A4_passport_photos.pdf
+*.pdf
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
